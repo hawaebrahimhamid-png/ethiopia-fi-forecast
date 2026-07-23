@@ -379,3 +379,21 @@ Forecast Ethiopia's **Account Ownership Rate** and **Digital Payment Usage** for
 - Access forecast table (`access_forecast_2025_2027.csv`)
 - Scenario visualizations
 - Forecast interpretation and documentation
+
+
+# Run the Dashboard
+
+1. Activate the virtual environment.
+
+2. Install the required packages:
+
+```bash
+pip install -r requirements.txt
+
+Start the Streamlit dashboard:
+streamlit run dashboard/app.py
+
+
+The dashboard will open in your browser at:
+
+http://localhost:8501
