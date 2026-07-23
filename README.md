@@ -357,3 +357,25 @@ Impact estimates and supporting evidence were obtained from:
 The Event Impact Model provides a framework for understanding how digital financial initiatives and policy changes influence financial inclusion in Ethiopia.
 
 The analysis shows that major events such as Telebirr Launch are associated with positive changes in digital financial indicators. Future improvements can use additional data and advanced statistical models for stronger impact estimation.
+
+# Task 4: Forecasting Access and Usage
+
+## Objective
+Forecast Ethiopia's **Account Ownership Rate** and **Digital Payment Usage** for **2025–2027** using historical financial inclusion data.
+
+## Work Completed
+- Defined forecast targets.
+- Built a linear regression model for Account Ownership Rate.
+- Created baseline forecasts for 2025–2027.
+- Incorporated expected event impacts through scenario analysis.
+- Developed optimistic, base, and pessimistic forecast scenarios.
+- Quantified uncertainty using forecast ranges.
+- Visualized forecast scenarios.
+- Interpreted forecast results, assumptions, and limitations.
+- Exported the Account Ownership forecast table.
+
+## Outputs
+- Forecasting notebook
+- Access forecast table (`access_forecast_2025_2027.csv`)
+- Scenario visualizations
+- Forecast interpretation and documentation
