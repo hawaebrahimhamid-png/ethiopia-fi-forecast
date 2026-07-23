@@ -231,3 +231,129 @@ These links represent hypotheses for future impact modeling.
 - Gender and regional data are limited.
 - ATM density and detailed infrastructure data are unavailable.
 - Correlation and impact findings require further validation.
+
+# Task 3: Event Impact Modeling
+
+## Overview
+
+This task develops an **Event–Indicator Association Model** to analyze how major financial inclusion events in Ethiopia influence key indicators.
+
+The analysis focuses on events such as:
+- Telebirr Launch
+- M-Pesa Ethiopia Launch
+- Digital infrastructure investments
+- Financial policy changes
+
+The goal is to identify event impacts, represent relationships between events and indicators, and validate the model using historical data.
+
+---
+
+## Objectives
+
+- Analyze event-impact relationships from the enriched dataset.
+- Join events with impact links using `parent_id`.
+- Create an Event–Indicator Association Matrix.
+- Visualize event effects using a heatmap.
+- Validate estimated impacts against historical observations.
+- Document methodology, assumptions, and limitations.
+
+---
+
+## Methodology
+
+The analysis followed these steps:
+
+1. Load financial inclusion data and impact links.
+2. Join event records with impact relationships.
+3. Create an event impact summary showing:
+   - Event
+   - Affected indicator
+   - Impact direction
+   - Estimated impact
+   - Lag period
+4. Build an Event–Indicator Association Matrix.
+5. Visualize relationships using a heatmap.
+6. Compare model expectations with historical observations.
+
+---
+
+## Event Impact Modeling
+
+The model represents event effects using:
+
+- **Impact estimates** → expected magnitude of change.
+- **Impact direction** → positive or negative influence.
+- **Lag months** → expected delay before effects appear.
+
+Due to limited historical observations, lag values are used descriptively rather than as a predictive time-decay model.
+
+---
+
+## Validation
+
+The Telebirr Launch was used for validation.
+
+Observed Mobile Money Account Rate:
+
+- 2021: **4.70%**
+- 2024: **9.45%**
+
+Observed change:
+
+**+4.75 percentage points**
+
+The model does not directly predict this value because no specific impact estimate exists for Mobile Money Account Rate. However, the observed growth is consistent with the expected positive influence of Telebirr on digital financial inclusion.
+
+---
+
+## Outputs
+
+Generated outputs include:
+
+- Event impact summary table
+- Event–Indicator Association Matrix
+- Heatmap visualization
+- Validation results
+
+Output file:
+data/processed/event_indicator_matrix.csv
+
+
+---
+
+## Assumptions
+
+- Impact estimates provided in the dataset are reasonable.
+- Event effects appear after the expected lag period.
+- Historical observations represent real financial inclusion changes.
+- Missing relationships indicate insufficient evidence.
+
+---
+
+## Limitations
+
+- Limited historical observations for some indicators.
+- Some impact estimates rely on expert judgement.
+- Multiple events may affect indicators at the same time.
+- External economic factors are not fully modeled.
+
+---
+
+## Sources
+
+Impact estimates and supporting evidence were obtained from:
+
+- Ethiopia Financial Inclusion enriched dataset
+- Ethio Telecom Reports
+- EthSwitch Reports
+- National Bank of Ethiopia publications
+- World Bank Global Findex
+- GSMA Mobile Money reports
+
+---
+
+## Conclusion
+
+The Event Impact Model provides a framework for understanding how digital financial initiatives and policy changes influence financial inclusion in Ethiopia.
+
+The analysis shows that major events such as Telebirr Launch are associated with positive changes in digital financial indicators. Future improvements can use additional data and advanced statistical models for stronger impact estimation.
