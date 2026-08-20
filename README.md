@@ -190,7 +190,7 @@ The project produces:
 Clone the repository:
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/hawaebrahimhamid-png/ethiopia-fi-forecast.git
 cd ethiopia-fi-forecast
 ```
 
@@ -242,6 +242,7 @@ http://localhost:8501
 
 ## Author
 
-**Hawa Ebrahim Hamid**
-
-Artificial Intelligence Mastery Program – 10 Academy
+**Hawa Ebrahim Hamid**  
+*AI.ML & Full-Stack Engineer | Kifiya AI Mastery Fellow @ 10 Academy*  
+- **Email:** hawaebrahimhamid@gmail.com  
+- **LinkedIn:** [linkedin.com/in/hawa-ebrahim-hamid](https://linkedin.com/in/hawa-ebrahim-hamid)
