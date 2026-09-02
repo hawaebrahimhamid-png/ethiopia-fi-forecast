@@ -1,4 +1,6 @@
-# Ethiopia Financial Inclusion Forecasting
+# 📈 Ethiopia Financial Inclusion Forecasting
+
+An end-to-end analytical pipeline and interactive dashboard examining Ethiopia's financial inclusion ecosystem—modeling historical access and digital payment trends, evaluating major policy and event impacts, and generating scenario-based forecasts for 2025–2027.
 
 ## Project Overview
 
@@ -190,7 +192,7 @@ The project produces:
 Clone the repository:
 
 ```bash
-git clone https://github.com/hawaebrahimhamid-png/ethiopia-fi-forecast.git
+git clone https://github.com/hawaebrahimhamid/ethiopia-fi-forecast.git
 cd ethiopia-fi-forecast
 ```
 
